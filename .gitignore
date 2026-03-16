@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env/
+.env
+frontend/
+test-api.sh
+test-api.ps1
